@@ -1,0 +1,29 @@
+# 🔹 Dependencies (both frontend + backend)
+node_modules/
+
+# 🔹 Environment files (IMPORTANT - secret)
+.env
+.env.*
+
+# 🔹 Build folders
+dist/
+build/
+out/
+
+# 🔹 Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+# 🔹 Optional (cache files)
+.cache/
